@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "retrieved_on": "2026-12-06",
+  "destination_visibility": "private",
+  "policy": "Read-only upstream comparison; no automatic overwrite, synchronization or license change.",
+  "skills": [
+    {
+      "name": "layered-docs-zh",
+      "destination_path": "skills/layered-docs-zh",
+      "source_repository": "https://github.com/justinatusa/research-skills",
+      "source_path": "skills/layered-docs-zh",
+      "baseline_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "private",
+      "upstream_license": "No upstream license file; user explicitly authorized private migration of their own material. No new public redistribution license granted.",
+      "license_evidence_paths": [],
+      "status": "unmodified",
+      "changes": [],
+      "compare_paths": [
+        "skills/layered-docs-zh"
+      ]
+    },
+    {
+      "name": "research-preferences",
+      "destination_path": "skills/research-preferences",
+      "source_repository": "https://github.com/justinatusa/research-skills",
+      "source_path": "skills/research-preferences",
+      "baseline_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "private",
+      "upstream_license": "No upstream license file; user explicitly authorized private migration of their own material. No new public redistribution license granted.",
+      "license_evidence_paths": [],
+      "status": "unmodified",
+      "changes": [],
+      "compare_paths": [
+        "skills/research-preferences"
+      ]
+    },
+    {
+      "name": "taxonomy-deep-research",
+      "destination_path": "skills/taxonomy-deep-research",
+      "source_repository": "https://github.com/justinatusa/research-skills",
+      "source_path": "skills/taxonomy-deep-research",
+      "baseline_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "private",
+      "upstream_license": "No upstream license file; user explicitly authorized private migration of their own material. No new public redistribution license granted.",
+      "license_evidence_paths": [],
+      "status": "unmodified",
+      "changes": [],
+      "compare_paths": [
+        "skills/taxonomy-deep-research"
+      ]
+    },
+    {
+      "name": "university-coursebook",
+      "destination_path": "skills/university-coursebook",
+      "source_repository": "https://github.com/justinatusa/university-skill",
+      "source_path": "skills/university-coursebook",
+      "baseline_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "public",
+      "upstream_license": "No upstream license file; user explicitly authorized private migration of their own material. No new public redistribution license granted.",
+      "license_evidence_paths": [],
+      "status": "unmodified",
+      "changes": [],
+      "compare_paths": [
+        "skills/university-coursebook"
+      ]
+    },
+    {
+      "name": "university-textbook",
+      "destination_path": "skills/university-textbook",
+      "source_repository": "https://github.com/justinatusa/university-skill",
+      "source_path": "skills/university-textbook",
+      "baseline_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "public",
+      "upstream_license": "No upstream license file; user explicitly authorized private migration of their own material. No new public redistribution license granted.",
+      "license_evidence_paths": [],
+      "status": "unmodified",
+      "changes": [],
+      "compare_paths": [
+        "skills/university-textbook"
+      ]
+    },
+    {
+      "name": "bench-explainer",
+      "destination_path": "skills/bench-explainer",
+      "source_repository": "https://github.com/justinatusa/llm-eval-scoring-taxonomy",
+      "source_path": ".agent/skills/bench-explainer",
+      "baseline_commit": "d0cb1edb70b592c38f613542ab20316d273f0b2f",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "public",
+      "upstream_license": "No upstream license file; user explicitly authorized private migration of their own material. No new public redistribution license granted.",
+      "license_evidence_paths": [],
+      "status": "unmodified",
+      "changes": [],
+      "compare_paths": [
+        ".agent/skills/bench-explainer"
+      ]
+    },
+    {
+      "name": "bench-explainer-v2",
+      "destination_path": "skills/bench-explainer-v2",
+      "source_repository": "https://github.com/justinatusa/llm-eval-scoring-taxonomy",
+      "source_path": ".agent/skills/bench-explainer-v2",
+      "baseline_commit": "d0cb1edb70b592c38f613542ab20316d273f0b2f",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "public",
+      "upstream_license": "No upstream license file; user explicitly authorized private migration of their own material. No new public redistribution license granted.",
+      "license_evidence_paths": [],
+      "status": "unmodified",
+      "changes": [],
+      "compare_paths": [
+        ".agent/skills/bench-explainer-v2"
+      ]
+    },
+    {
+      "name": "socratic-tutor",
+      "destination_path": "skills/socratic-tutor",
+      "source_repository": "https://github.com/janestreet/agent_skills",
+      "source_path": "socratic-tutor",
+      "baseline_commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "public",
+      "upstream_license": "MIT",
+      "license_evidence_paths": [
+        "LICENSE.md"
+      ],
+      "status": "unmodified",
+      "changes": [],
+      "compare_paths": [
+        "socratic-tutor",
+        "LICENSE.md"
+      ]
+    },
+    {
+      "name": "explorable-explanations",
+      "destination_path": "skills/explorable-explanations",
+      "source_repository": "https://github.com/nityeshaga/claude-home-base",
+      "source_path": "plugins/creative/skills/explorable-explanations",
+      "baseline_commit": "a74d21dbde53364c8105834ca70213f6330d2c96",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "public",
+      "upstream_license": "MIT (repository README declaration); frontend-design reference includes Anthropic-derived Apache-2.0 material; Evolution of Trust screenshots CC0-1.0",
+      "license_evidence_paths": [
+        "README.md"
+      ],
+      "status": "adapted",
+      "changes": [
+        "Normalize frontmatter name to explorable-explanations.",
+        "Default to direct ChatGPT exploration with a prediction, learner action, feedback and a choice of next branch; retain one idea at a time and topic-shaped navigation.",
+        "Make HTML decks, plan.md, local tooling, screenshots and delegated design reviews conditional on requested deliverable and host capabilities.",
+        "Keep all upstream references and screenshots byte-for-byte, scoped as design guidance when building a visual."
+      ],
+      "compare_paths": [
+        "plugins/creative/skills/explorable-explanations",
+        "README.md"
+      ]
+    },
+    {
+      "name": "crash-course",
+      "destination_path": "skills/crash-course",
+      "source_repository": "https://github.com/oleg-koval/agent-skills",
+      "source_path": "plugins/olko-reflection/skills/crash-course",
+      "baseline_commit": "f711e00ca3e6e3231baa76f19976334c6b70a96d",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "public",
+      "upstream_license": "MIT",
+      "license_evidence_paths": [
+        "LICENSE"
+      ],
+      "status": "adapted",
+      "changes": [
+        "Use available ChatGPT sources/connectors/uploads without requiring local CLIs or a fixed tool list.",
+        "Default to an adaptive sprint without a fixed course duration; preserve four teaching phases and all six modes.",
+        "Return reusable notes in chat; file saving is optional.",
+        "Keep source grounding, 80/20 selection, active recall, one question at a time, targeted feedback and Feynman loops."
+      ],
+      "compare_paths": [
+        "plugins/olko-reflection/skills/crash-course",
+        "LICENSE"
+      ]
+    },
+    {
+      "name": "project-architecture-map",
+      "source_repository": "https://github.com/justinatusa/justin-skills",
+      "source_path": "skills/project-architecture-map",
+      "baseline_commit": "d46c632676e5383c4684367a55540dc73832030d",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "public",
+      "status": "blocked-not-copied",
+      "upstream_license": "No redistribution permission found for third-party Gist text or demo image.",
+      "changes": [],
+      "compare_paths": [
+        "skills/project-architecture-map",
+        "README.md"
+      ],
+      "third_party_source": "https://gist.github.com/linearuncle/f9e22e01477c44c328f8e34103ec5fd2",
+      "reason": "Existing SKILL explicitly says third-party Gist copied verbatim. User ownership of the containing repository is not permission from the third-party author. Keep original accessible; copy only after a license or permission is established."
+    }
+  ],
+  "auxiliary_sources": [
+    {
+      "repository": "https://github.com/ncase/trust",
+      "commit": "6ec45d73befdb922bd40654dd1c1c903a953562f",
+      "paths": [
+        "LICENSE",
+        "README.md"
+      ],
+      "license": "CC0-1.0",
+      "role": "license evidence for static Evolution of Trust screenshots"
+    },
+    {
+      "repository": "https://github.com/anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "paths": [
+        "skills/frontend-design/LICENSE.txt",
+        "skills/frontend-design/SKILL.md"
+      ],
+      "license": "Apache-2.0",
+      "role": "license evidence for Anthropic-derived frontend design reference; exact earlier derivation commit unknown"
+    }
+  ]
+}

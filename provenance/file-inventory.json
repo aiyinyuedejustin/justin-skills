@@ -1,0 +1,387 @@
+[
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/layered-docs-zh/SKILL.md",
+    "destination_path": "skills/layered-docs-zh/SKILL.md",
+    "source_blob": "707056ba6623058ebc3993c55cb847f5ee11fb65"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/layered-docs-zh/references/glossary-sources-conflicts-templates.md",
+    "destination_path": "skills/layered-docs-zh/references/glossary-sources-conflicts-templates.md",
+    "source_blob": "5ef178e2b1ab403fd2987c0bf0be5b02b18a64ff"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/layered-docs-zh/references/layer-templates.md",
+    "destination_path": "skills/layered-docs-zh/references/layer-templates.md",
+    "source_blob": "a308f5b4d0c466c7bdabb80e2d71da25cb31b9ce"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/layered-docs-zh/references/style-rules.md",
+    "destination_path": "skills/layered-docs-zh/references/style-rules.md",
+    "source_blob": "232590d7e01c5dc0e60a313ef8c9de781e5416e4"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/research-preferences/SKILL.md",
+    "destination_path": "skills/research-preferences/SKILL.md",
+    "source_blob": "cece81811ae21b0cca682d21f7dc84234f9f78e8"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/taxonomy-deep-research/SKILL.md",
+    "destination_path": "skills/taxonomy-deep-research/SKILL.md",
+    "source_blob": "0c33d5e9bdef7b8109bb67fb678f853b593d23af"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/taxonomy-deep-research/references/cloud-agent-working-method.md",
+    "destination_path": "skills/taxonomy-deep-research/references/cloud-agent-working-method.md",
+    "source_blob": "3ad910895f1d7cb8d1ba89d63482c1ae0f62e4c5"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/taxonomy-deep-research/references/dimension-design-checklist.md",
+    "destination_path": "skills/taxonomy-deep-research/references/dimension-design-checklist.md",
+    "source_blob": "26a2c34b1be043c7f170f57499654daf98b79ebe"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/taxonomy-deep-research/references/item-registry-template.md",
+    "destination_path": "skills/taxonomy-deep-research/references/item-registry-template.md",
+    "source_blob": "bae4b2d451c88666ee614f485a5cf0fc1488e7fe"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/taxonomy-deep-research/references/source-evidence-rules.md",
+    "destination_path": "skills/taxonomy-deep-research/references/source-evidence-rules.md",
+    "source_blob": "68820d007e1efcd40c74d4f4240a3d76eac0a106"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "skills/taxonomy-deep-research/references/verification-checklist.md",
+    "destination_path": "skills/taxonomy-deep-research/references/verification-checklist.md",
+    "source_blob": "14234135f59ad0cbfa2b18f7ce5810fa578ff23b"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "prompts/TEMPLATE.md",
+    "destination_path": "prompts/TEMPLATE.md",
+    "source_blob": "a5e53dd7e101ca2b9c14a44802b1893946c7ab5d"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "prompts/bench-list.md",
+    "destination_path": "prompts/bench-list.md",
+    "source_blob": "c16d6b49a226727427b24b3494cb5f1a14b2e034"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "prompts/example-agent-benchmarks-harbor.md",
+    "destination_path": "prompts/example-agent-benchmarks-harbor.md",
+    "source_blob": "6f546e1bd34127f7967f0c5593a3df2a0ecb682c"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "prompts/harbor-unified-abstraction-BACKGROUND.md",
+    "destination_path": "prompts/harbor-unified-abstraction-BACKGROUND.md",
+    "source_blob": "67f6551f2a7d18d6eb1f62d528b3eee85e62c46a"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "prompts/harbor-unified-abstraction-research.md",
+    "destination_path": "prompts/harbor-unified-abstraction-research.md",
+    "source_blob": "c7777092f5a7669b04a1335f187891aef95583e8"
+  },
+  {
+    "source_repository": "justinatusa/research-skills",
+    "source_commit": "d8cd588133aabcbf9f6efdc99e89b982289eb9b2",
+    "source_path": "README.md",
+    "destination_path": "provenance/original-readmes/research-skills.md",
+    "source_blob": "d25cacb088ce532fc7d8dda4777c77202e305cff"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "skills/university-coursebook/SKILL.md",
+    "destination_path": "skills/university-coursebook/SKILL.md",
+    "source_blob": "2f370b1218e290897b322a2acfcff5024172377d"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "skills/university-coursebook/assets/latex-template.tex",
+    "destination_path": "skills/university-coursebook/assets/latex-template.tex",
+    "source_blob": "c594cbee14709f30bd972011a28ea43f76a4d204"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "skills/university-coursebook/references/diagram-guide.md",
+    "destination_path": "skills/university-coursebook/references/diagram-guide.md",
+    "source_blob": "e9eadf949468b16064370a4f4c16ee9f25b39e24"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "skills/university-coursebook/references/latex-checklist.md",
+    "destination_path": "skills/university-coursebook/references/latex-checklist.md",
+    "source_blob": "b18345e009bdb7d1500b50c75bd3d33f971831e1"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "skills/university-coursebook/references/writing-guide.md",
+    "destination_path": "skills/university-coursebook/references/writing-guide.md",
+    "source_blob": "57850d48614193ad50171eb9cc7f389c0a058e92"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "skills/university-textbook/SKILL.md",
+    "destination_path": "skills/university-textbook/SKILL.md",
+    "source_blob": "c059f0630667811999ab57dade81c57b90f65eb2"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "skills/university-textbook/references/diagram-guide.md",
+    "destination_path": "skills/university-textbook/references/diagram-guide.md",
+    "source_blob": "b09e94df2b78e3b0dd3c97421f759ae35430aead"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "skills/university-textbook/references/math-appendix-guide.md",
+    "destination_path": "skills/university-textbook/references/math-appendix-guide.md",
+    "source_blob": "579088ca7c435ef05f0eef671f3f1e6bbc94bdfa"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "skills/university-textbook/references/writing-guide.md",
+    "destination_path": "skills/university-textbook/references/writing-guide.md",
+    "source_blob": "67878f5dccef58821adea41ee18969e2024d68e2"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/hero.gif",
+    "destination_path": "assets/hero.gif",
+    "source_blob": "099e3c72005ab21d38116eef667fe9fe238d3ebc"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/hero.html",
+    "destination_path": "assets/hero.html",
+    "source_blob": "6ad0e37845b3c7362d794d01af26c587a6d41c46"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/hero.mp4",
+    "destination_path": "assets/hero.mp4",
+    "source_blob": "93b99e4d418193a4e326e3bea59bae06cd4d1ea7"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/samples/pdfs/ai4s-protein-design.pdf",
+    "destination_path": "assets/samples/pdfs/ai4s-protein-design.pdf",
+    "source_blob": "60b66a399cb828bcdbbd0a8433a3449befccd247"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/samples/pdfs/muon-optimizer.pdf",
+    "destination_path": "assets/samples/pdfs/muon-optimizer.pdf",
+    "source_blob": "cb32c0df12225620bdc8c5f57cf8b4ec7ceacbcc"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/samples/screenshots/ai4s-alphafold.png",
+    "destination_path": "assets/samples/screenshots/ai4s-alphafold.png",
+    "source_blob": "2896ec711c9b35d104d84e56aa153b965d41563a"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/samples/screenshots/ai4s-cover.png",
+    "destination_path": "assets/samples/screenshots/ai4s-cover.png",
+    "source_blob": "3b7ad603fc246f0579586a802cd2550584b8c8e4"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/samples/screenshots/ai4s-worked-example.png",
+    "destination_path": "assets/samples/screenshots/ai4s-worked-example.png",
+    "source_blob": "75b5ae60404667da627e418e66f8e714a10b79e2"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/samples/screenshots/muon-code.png",
+    "destination_path": "assets/samples/screenshots/muon-code.png",
+    "source_blob": "66f57d2a3f4a2d1ffa5433142d16df55ec9609c7"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/samples/screenshots/muon-cover.png",
+    "destination_path": "assets/samples/screenshots/muon-cover.png",
+    "source_blob": "db33a1846dde447353dfc4f14f57ec5a85516176"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "assets/samples/screenshots/muon-orthogonalization.png",
+    "destination_path": "assets/samples/screenshots/muon-orthogonalization.png",
+    "source_blob": "d76e496632ba36eb9e940aa500730cd42bd01921"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "README.md",
+    "destination_path": "provenance/original-readmes/university-skill.md",
+    "source_blob": "26efeffb589059e87b08e92bd86fb483bf0c3e09"
+  },
+  {
+    "source_repository": "justinatusa/university-skill",
+    "source_commit": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1",
+    "source_path": "README_EN.md",
+    "destination_path": "provenance/original-readmes/university-skill-en.md",
+    "source_blob": "0d663f539a7b7687c4af43e56fae67943227c8b0"
+  },
+  {
+    "source_repository": "justinatusa/llm-eval-scoring-taxonomy",
+    "source_commit": "d0cb1edb70b592c38f613542ab20316d273f0b2f",
+    "source_path": ".agent/skills/bench-explainer/SKILL.md",
+    "destination_path": "skills/bench-explainer/SKILL.md",
+    "source_blob": "b08117c00ce4464c79372253794116447daa7e6f"
+  },
+  {
+    "source_repository": "justinatusa/llm-eval-scoring-taxonomy",
+    "source_commit": "d0cb1edb70b592c38f613542ab20316d273f0b2f",
+    "source_path": ".agent/skills/bench-explainer-v2/SKILL.md",
+    "destination_path": "skills/bench-explainer-v2/SKILL.md",
+    "source_blob": "55bb9f3a88a4cc50580db538dd4f960c25739ab8"
+  },
+  {
+    "source_repository": "janestreet/agent_skills",
+    "source_commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+    "source_path": "socratic-tutor/SKILL.md",
+    "destination_path": "skills/socratic-tutor/SKILL.md",
+    "source_blob": "93bb7befeb73c41b4354175f9ef765547d4f3506"
+  },
+  {
+    "source_repository": "janestreet/agent_skills",
+    "source_commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+    "source_path": "LICENSE.md",
+    "destination_path": "skills/socratic-tutor/LICENSE.md",
+    "source_blob": "cb7afe58fa6a98b61f7a572e3318b98c28f91955"
+  },
+  {
+    "source_repository": "nityeshaga/claude-home-base",
+    "source_commit": "a74d21dbde53364c8105834ca70213f6330d2c96",
+    "source_path": "plugins/creative/skills/explorable-explanations/SKILL.md",
+    "destination_path": "skills/explorable-explanations/SKILL.md",
+    "source_blob": "e910bb198eca8d0b94f1fafcfbb38561dd09f5e2"
+  },
+  {
+    "source_repository": "nityeshaga/claude-home-base",
+    "source_commit": "a74d21dbde53364c8105834ca70213f6330d2c96",
+    "source_path": "plugins/creative/skills/explorable-explanations/references/evolution-of-trust/01-story-and-invitation.png",
+    "destination_path": "skills/explorable-explanations/references/evolution-of-trust/01-story-and-invitation.png",
+    "source_blob": "053a45392930c899261b87d51d442d3eeb0d7fbe"
+  },
+  {
+    "source_repository": "nityeshaga/claude-home-base",
+    "source_commit": "a74d21dbde53364c8105834ca70213f6330d2c96",
+    "source_path": "plugins/creative/skills/explorable-explanations/references/evolution-of-trust/02-prediction-and-model.png",
+    "destination_path": "skills/explorable-explanations/references/evolution-of-trust/02-prediction-and-model.png",
+    "source_blob": "5dc8afb1370b47257872e999b09294107b127152"
+  },
+  {
+    "source_repository": "nityeshaga/claude-home-base",
+    "source_commit": "a74d21dbde53364c8105834ca70213f6330d2c96",
+    "source_path": "plugins/creative/skills/explorable-explanations/references/evolution-of-trust/03-sandbox-controls.png",
+    "destination_path": "skills/explorable-explanations/references/evolution-of-trust/03-sandbox-controls.png",
+    "source_blob": "4c7beff8619697079fe3ea2e2b27e42ce257e58f"
+  },
+  {
+    "source_repository": "nityeshaga/claude-home-base",
+    "source_commit": "a74d21dbde53364c8105834ca70213f6330d2c96",
+    "source_path": "plugins/creative/skills/explorable-explanations/references/explorable-craft.md",
+    "destination_path": "skills/explorable-explanations/references/explorable-craft.md",
+    "source_blob": "5a06ca9661ea59da209016136c646c0392f64614"
+  },
+  {
+    "source_repository": "nityeshaga/claude-home-base",
+    "source_commit": "a74d21dbde53364c8105834ca70213f6330d2c96",
+    "source_path": "plugins/creative/skills/explorable-explanations/references/frontend-design.md",
+    "destination_path": "skills/explorable-explanations/references/frontend-design.md",
+    "source_blob": "4bb3127081ea5aa4426fa755a146a6d30141f5db"
+  },
+  {
+    "source_repository": "nityeshaga/claude-home-base",
+    "source_commit": "a74d21dbde53364c8105834ca70213f6330d2c96",
+    "source_path": "plugins/creative/skills/explorable-explanations/references/playbook.md",
+    "destination_path": "skills/explorable-explanations/references/playbook.md",
+    "source_blob": "358edfaf3e79cfc4a03b613412cf9c6bea5e12af"
+  },
+  {
+    "source_repository": "nityeshaga/claude-home-base",
+    "source_commit": "a74d21dbde53364c8105834ca70213f6330d2c96",
+    "source_path": "README.md",
+    "destination_path": "provenance/original-readmes/claude-home-base.md",
+    "source_blob": "7e2a28f576c4b4d74daaec242c5867a271253836"
+  },
+  {
+    "source_repository": "oleg-koval/agent-skills",
+    "source_commit": "f711e00ca3e6e3231baa76f19976334c6b70a96d",
+    "source_path": "plugins/olko-reflection/skills/crash-course/SKILL.md",
+    "destination_path": "skills/crash-course/SKILL.md",
+    "source_blob": "46ce8b24e12dceac60e8d4c66b1dc57f677f8aa1"
+  },
+  {
+    "source_repository": "oleg-koval/agent-skills",
+    "source_commit": "f711e00ca3e6e3231baa76f19976334c6b70a96d",
+    "source_path": "LICENSE",
+    "destination_path": "skills/crash-course/LICENSE",
+    "source_blob": "fa1c7720bfcad4be2363fe45660dcd068ca788e2"
+  },
+  {
+    "source_repository": "nityeshaga/claude-home-base",
+    "source_commit": "a74d21dbde53364c8105834ca70213f6330d2c96",
+    "source_path": "plugins/creative/skills/explorable-explanations/SKILL.md",
+    "destination_path": "provenance/baselines/explorable-explanations.md",
+    "source_blob": "e910bb198eca8d0b94f1fafcfbb38561dd09f5e2"
+  },
+  {
+    "source_repository": "oleg-koval/agent-skills",
+    "source_commit": "f711e00ca3e6e3231baa76f19976334c6b70a96d",
+    "source_path": "plugins/olko-reflection/skills/crash-course/SKILL.md",
+    "destination_path": "provenance/baselines/crash-course.md",
+    "source_blob": "46ce8b24e12dceac60e8d4c66b1dc57f677f8aa1"
+  }
+]
