@@ -33,6 +33,15 @@
 
 ## ChatGPT 插件
 
+| 插件 | 版本 | 可见性 |
+|---|---|---|
+| [Bench Explainer](https://chatgpt.com/plugins/plugins_6b13f131fc7481919b4e76e9d81e0703) | 0.1.2 | 私有 |
+| [Socratic Tutor](https://chatgpt.com/plugins/plugins_6b14e459f2288191a326bf24516276d6) | 0.1.0 | 私有 |
+| [Explorable Explanations](https://chatgpt.com/plugins/plugins_6b14e463c7a88191a31373b176745b62) | 0.1.0 | 私有 |
+| [Crash Course](https://chatgpt.com/plugins/plugins_6b14e46ed53c8191b342f96563599501) | 0.1.0 | 私有 |
+
+保存后的配置已回读；根据保存配置中的直接路径，通过主账号 GitHub 连接器实际读取成功。尚未在新聊天跑完整教学流程。详细证据与旧仓处置见 [validation.json](provenance/validation.json)。
+
 Bench Explainer 保持现有插件身份，仅动态加载 `skills/bench-explainer-v2/SKILL.md`。V1 `bench-explainer` 只作为完整保留版本。
 
 Socratic Tutor、Explorable Explanations、Crash Course 各用独立私有薄封装，直接通过已连接 GitHub 主账号读取本仓 main 下对应技能。封装中不复制教学主体，不加 SHA256、中间索引加载器或新服务器。Explorable 也从同一技能路径读取所需 references。读取失败必须说明具体文件，不冒称已按技能运行。
@@ -47,3 +56,5 @@ Socratic Tutor、Explorable Explanations、Crash Course 各用独立私有薄封
 - 旧 justin-skills：唯一的 project-architecture-map 标注第三方 Gist 原文，原文及示意图片未发现再分发授权，因此不复制。来源、精确旧仓 commit 和阻塞已进入台账；旧仓继续保留相关内容，不能声称全部迁移完成。
 
 安装一个技能时请复制其整个目录，包括 references、assets 和许可证；University 的完整示例 PDF 位于仓库根 assets/samples/pdfs/。
+
+旧 justinatusa/justin-skills 已标为停用维护入口并指向本仓；research-skills 已加维护迁移说明。两者内容和可见性保留，均未归档或删除。
