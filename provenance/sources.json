@@ -199,6 +199,42 @@
       ],
       "third_party_source": "https://gist.github.com/linearuncle/f9e22e01477c44c328f8e34103ec5fd2",
       "reason": "Existing SKILL explicitly says third-party Gist copied verbatim. User ownership of the containing repository is not permission from the third-party author. Keep original accessible; copy only after a license or permission is established."
+    },
+    {
+      "name": "expert-lens",
+      "destination_path": "skills/expert-lens",
+      "source_repository": "https://github.com/d-wwei/learn-anything",
+      "source_path": "SKILL.md",
+      "baseline_commit": "278ca5722c7473fcf9743d333c0229054c93f4fc",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "public",
+      "upstream_license": "MIT (repository metadata); original synthesis, not a verbatim copy.",
+      "status": "inspired-original",
+      "changes": [
+        "Retains expert mental models and knowledge selection as inspiration; removes fixed counts and persistent learning infrastructure.",
+        "Standalone cross-domain Chinese V2 reviewed and approved by user; adaptive search and non-exhaustive exploration cues."
+      ],
+      "compare_paths": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "extract-wisdom",
+      "destination_path": "skills/extract-wisdom",
+      "source_repository": "https://github.com/danielmiessler/Fabric",
+      "source_path": "data/patterns/extract_wisdom/system.md",
+      "baseline_commit": "4004c51b9e54356ce64015b6d649ac4765cbde08",
+      "retrieved_on": "2026-12-06",
+      "source_visibility": "public",
+      "upstream_license": "MIT (repository metadata); original synthesis, not a verbatim copy.",
+      "status": "inspired-original",
+      "changes": [
+        "Retains the source's focus on valuable ideas, facts, habits, insights and references; removes fixed word and item counts.",
+        "Standalone cross-domain Chinese V2 reviewed and approved by user; holistic source review, adaptive extraction and evidence boundaries."
+      ],
+      "compare_paths": [
+        "data/patterns/extract_wisdom/system.md"
+      ]
     }
   ],
   "auxiliary_sources": [
