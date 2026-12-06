@@ -110,8 +110,10 @@
       "source_visibility": "public",
       "upstream_license": "No upstream license file; user explicitly authorized private migration of their own material. No new public redistribution license granted.",
       "license_evidence_paths": [],
-      "status": "unmodified",
-      "changes": [],
+      "status": "adapted",
+      "changes": [
+        "2026-12-06: add one research-access sentence to proactively identify useful external resources/connectors/MCP/plugins, disclose access obstacles and request user authorization while continuing accessible research."
+      ],
       "compare_paths": [
         ".agent/skills/bench-explainer-v2"
       ]
