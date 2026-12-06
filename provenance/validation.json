@@ -1,0 +1,158 @@
+{
+  "verified_on": "2026-12-06",
+  "destination_repository": "https://github.com/aiyinyuedejustin/justin-skills",
+  "destination_visibility": "private",
+  "default_branch": "main",
+  "content_commit": "6cd63ffa9b546b86a2334dd21a0c2897c385d434",
+  "files_verified_at_content_commit": 62,
+  "verification": {
+    "all_remote_blobs_equal_local": true,
+    "only_adapted_skill_entrypoints_changed": [
+      "explorable-explanations",
+      "crash-course"
+    ],
+    "socratic_tutor_entrypoint_byte_identical": true,
+    "private_github_source_fetches": [
+      {
+        "plugin": "bench-explainer",
+        "source_path": "skills/bench-explainer-v2/SKILL.md",
+        "blob": "55bb9f3a88a4cc50580db538dd4f960c25739ab8",
+        "status": "read-success"
+      },
+      {
+        "plugin": "socratic-tutor",
+        "source_path": "skills/socratic-tutor/SKILL.md",
+        "blob": "93bb7befeb73c41b4354175f9ef765547d4f3506",
+        "status": "read-success"
+      },
+      {
+        "plugin": "explorable-explanations",
+        "source_path": "skills/explorable-explanations/SKILL.md",
+        "blob": "ff341a1e4309e99a79afcd0a5396cef0bf5ace06",
+        "status": "read-success"
+      },
+      {
+        "plugin": "crash-course",
+        "source_path": "skills/crash-course/SKILL.md",
+        "blob": "b0af4624713b70b4c221def2d444051c5e71a72e",
+        "status": "read-success"
+      }
+    ],
+    "explorable_references_fetched": [
+      "references/playbook.md",
+      "references/explorable-craft.md",
+      "references/frontend-design.md"
+    ],
+    "screenshot_fetch_test": {
+      "path": "skills/explorable-explanations/references/evolution-of-trust/01-story-and-invitation.png",
+      "encoding": "base64",
+      "success": true
+    },
+    "plugin_files_and_release_readback": true,
+    "full_teaching_session_in_fresh_chat_tested": false
+  },
+  "plugins": [
+    {
+      "name": "bench-explainer",
+      "plugin_id": "plugins_6b13f131fc7481919b4e76e9d81e0703",
+      "description": "Explain LLM benchmarks using the latest bench-explainer instructions loaded from GitHub main on every invocation.",
+      "version": "0.1.2",
+      "current_release_id": "pluginrel_6b14e4513cac8191b01ebfce8a3c68fa",
+      "scope": "USER",
+      "discoverability": "PRIVATE",
+      "plugin_url": "https://chatgpt.com/plugins/plugins_6b13f131fc7481919b4e76e9d81e0703",
+      "release_id": "pluginrel_6b14e4513cac8191b01ebfce8a3c68fa",
+      "latest_release_id": "pluginrel_6b14e4513cac8191b01ebfce8a3c68fa",
+      "status": "updated"
+    },
+    {
+      "name": "socratic-tutor",
+      "plugin_id": "plugins_6b14e459f2288191a326bf24516276d6",
+      "description": "用苏格拉底式诊断、逐步提问与独立验证帮助用户掌握一个主题时使用。",
+      "version": "0.1.0",
+      "current_release_id": "pluginrel_6b14e45bf984819190608f2980d1d9d1",
+      "scope": "USER",
+      "discoverability": "PRIVATE",
+      "plugin_url": "https://chatgpt.com/plugins/plugins_6b14e459f2288191a326bf24516276d6",
+      "release_id": "pluginrel_6b14e45bf984819190608f2980d1d9d1",
+      "latest_release_id": "pluginrel_6b14e45bf984819190608f2980d1d9d1",
+      "status": "created"
+    },
+    {
+      "name": "explorable-explanations",
+      "plugin_id": "plugins_6b14e463c7a88191a31373b176745b62",
+      "description": "通过预测、变量实验、因果反馈和分支探索帮助用户建立直觉时使用。",
+      "version": "0.1.0",
+      "current_release_id": "pluginrel_6b14e4653ae08191966dc7a1dee347d9",
+      "scope": "USER",
+      "discoverability": "PRIVATE",
+      "plugin_url": "https://chatgpt.com/plugins/plugins_6b14e463c7a88191a31373b176745b62",
+      "release_id": "pluginrel_6b14e4653ae08191966dc7a1dee347d9",
+      "latest_release_id": "pluginrel_6b14e4653ae08191966dc7a1dee347d9",
+      "status": "created"
+    },
+    {
+      "name": "crash-course",
+      "plugin_id": "plugins_6b14e46ed53c8191b342f96563599501",
+      "description": "用户希望通过真实资料、主动回忆、费曼循环或速查表快速掌握主题时使用。",
+      "version": "0.1.0",
+      "current_release_id": "pluginrel_6b14e47047908191a1d73eaf323664ce",
+      "scope": "USER",
+      "discoverability": "PRIVATE",
+      "plugin_url": "https://chatgpt.com/plugins/plugins_6b14e46ed53c8191b342f96563599501",
+      "release_id": "pluginrel_6b14e47047908191a1d73eaf323664ce",
+      "latest_release_id": "pluginrel_6b14e47047908191a1d73eaf323664ce",
+      "status": "created"
+    }
+  ],
+  "source_heads_after_migration": [
+    {
+      "repo": "justinatusa/justin-skills",
+      "head": "e71dff22634cd50db7247c08e4207fe653f9f97a"
+    },
+    {
+      "repo": "justinatusa/research-skills",
+      "head": "dbe4df8d703cf5c7d89babdf4f9f76e5d6077fda"
+    },
+    {
+      "repo": "justinatusa/university-skill",
+      "head": "783073d478f11c1c05b8ddfaa4db9bb0670c89a1"
+    },
+    {
+      "repo": "justinatusa/llm-eval-scoring-taxonomy",
+      "head": "d0cb1edb70b592c38f613542ab20316d273f0b2f"
+    }
+  ],
+  "legacy_repositories": [
+    {
+      "repo": "justin-skills",
+      "visibility": "public",
+      "archived": false,
+      "deprecation_readback": true
+    },
+    {
+      "repo": "research-skills",
+      "visibility": "private",
+      "archived": false,
+      "deprecation_readback": true
+    }
+  ],
+  "blockers": [
+    {
+      "skill": "project-architecture-map",
+      "status": "not-copied",
+      "reason": "Third-party Gist text and demo image lack verified redistribution permission; legacy repository retained with deprecation notice."
+    },
+    {
+      "repository": "justinatusa/research-skills",
+      "status": "not-archived",
+      "reason": "All content migrated, but remaining external installations/callers cannot be ruled out; README redirects and content retained."
+    }
+  ],
+  "notes": [
+    "GitHub connector used with primary and second linked accounts as appropriate.",
+    "Repository creation used the authorized gh fallback because connector exposes no repository-creation tool; bulk binary-preserving content upload used git; private source access and saved plugin URLs were tested through GitHub connector.",
+    "Original university-skill and llm-eval-scoring-taxonomy heads are unchanged.",
+    "No university plugin; no SHA256 or intermediate source-loading layer."
+  ]
+}
