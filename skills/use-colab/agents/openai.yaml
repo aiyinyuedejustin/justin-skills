@@ -1,0 +1,6 @@
+interface:
+  display_name: Colab on Demand
+  short_description: 点名后查询 Colab 算力或执行指定实验
+  default_prompt: 只用官方 Colab MCP 查可申请的 GPU，禁止启动运行时、打开网页或使用 CLI。
+policy:
+  allow_implicit_invocation: true

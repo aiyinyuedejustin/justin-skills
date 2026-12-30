@@ -1,0 +1,5 @@
+mcp.json
+.app.json
+*.zip
+client_secret*.json
+__pycache__/

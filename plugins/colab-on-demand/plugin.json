@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "colab-on-demand",
+  "version": "0.1.0",
+  "description": "用户明确点名 Google Colab 时，按账号查询余额和硬件资格，或执行指定实验并核对临时资源。",
+  "author": {"name": "Justin"},
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Colab on Demand",
+        "developerName": "Justin",
+        "category": "Developer Tools",
+        "shortDescription": "点名后查询 Colab 算力或执行指定实验",
+        "longDescription": "按需检查账号、订阅、GPU 资格和运行时。优先使用已授权的 Google 官方 Colab MCP。可从获准的云端渠道补查剩余 CU。账号连接独立授权，只有明确要求在 Colab 运行具体实验时才可申请算力。",
+        "capabilities": [],
+        "defaultPrompt": [
+          "只用官方 Colab MCP 调 list_runtime_specs 查 GPU 资格，不要用网页或 CLI，不要启动运行时。",
+          "查两个 Colab 账号各自的可用 CU、可选 GPU 和活动会话，不启动运行时。",
+          "帮我准备一个 Colab 实验计划，先不要访问账号或运行代码。"
+        ]
+      }
+    }
+  }
+}
